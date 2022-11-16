@@ -1,0 +1,1 @@
+Welcome to the pensamento-computacional wiki!n  523162323hnhngnhmhbnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
